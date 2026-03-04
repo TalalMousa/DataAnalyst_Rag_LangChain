@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+pydantic
+python-dotenv
+fastapi
+uvicorn
+streamlit
+requests
+python-multipart
+langchain
+langchain-core
+langchain-community
+langchain-openai
+faiss-cpu
+tabulate
